@@ -21,8 +21,9 @@ function Login() {
   const handleLogin = async (e) => {
     if (e && e.preventDefault) e.preventDefault();
     try {
+      const apiUrl = process.env.REACT_APP_API_URL || "http://127.0.0.1:8000";
       const res = await axios.post(
-        "http://127.0.0.1:8000/api-token-auth/",
+        `${apiUrl}/api-token-auth/`,
         creds
       );
 

@@ -10,8 +10,9 @@ function LiveStudentList() {
     const fetchData = async () => {
       try {
         // 2. Make the request
+        const apiUrl = process.env.REACT_APP_API_URL || "http://127.0.0.1:8000";
         const res = await axios.get(
-          'http://127.0.0.1:8000/academic/api/students/'
+          `${apiUrl}/academic/api/students/`
         );
 
         // 3. Update State (Axios puts data inside .data)
