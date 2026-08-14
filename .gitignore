@@ -1,0 +1,10 @@
+node_modules/
+/Django/env/
+/Django/venv/
+__pycache__/
+*.pyc
+db.sqlite3
+/university-web/build/
+.env
+.idea/
+.vscode/
